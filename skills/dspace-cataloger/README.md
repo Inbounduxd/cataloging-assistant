@@ -110,3 +110,7 @@ finding or proposal
 ```
 
 This registry must be updated whenever the repository-preserved current version changes.
+
+## Catalogación por lotes
+
+[Contrato del proyecto Lenguas Indígenas para v3.9.3](FLUJO-CATALOGACION-LOTES.md)
